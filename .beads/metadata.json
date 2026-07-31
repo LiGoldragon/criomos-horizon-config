@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "criomos_horizon_config",
+  "project_id": "22473b34-b1f8-460d-b77e-b1d7bffb838e"
+}
