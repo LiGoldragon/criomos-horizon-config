@@ -9,9 +9,9 @@ This repository exists so pan-horizon identity and temporary network facts live 
 
 The authoring boundary is sharp: a value belongs here only if another cluster owner would author it differently, `horizon-rs` cannot derive it, and it is not a CriomOS implementation choice. This is not a grab-bag for anything cluster-adjacent. The IPv4 LAN record is an explicit transitional value; replace it with the IPv6-first network design when that lands rather than treating the transitional shape as permanent.
 
-The repository intentionally contains one small NOTA record:
+The repository intentionally contains one small DOTOS record:
 
-- `horizon.nota` -> `horizon-rs::HorizonProposal`
+- `horizon.dotos` -> `horizon-rs::HorizonProposal`
 
 The boundary is narrow:
 

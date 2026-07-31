@@ -1,7 +1,7 @@
 # Agent Bootstrap - criomos-horizon-config
 
 This repository contains pan-horizon authored configuration consumed by
-`horizon-rs` alongside per-cluster `datom.nota` files.
+`horizon-rs` alongside per-cluster `datom.dotos` files.
 
 ## Required Reading
 
@@ -21,7 +21,7 @@ and secrets stay in cluster repositories such as `goldragon`.
 
 ## Rules
 
-- NOTA is the authored data format.
+- DOTOS is the authored data format.
 - Do not put cluster-specific data here.
 - Do not put CriomOS runtime defaults or catalogs here.
 - Use `jj` for all version-control operations.
