@@ -1,6 +1,14 @@
 # criomos-horizon-config
 
-Pan-horizon DOTOS configuration for the LiGoldragon CriomOS horizon.
+`horizon-configuration.datom` authors the horizon-wide `HorizonConfiguration`:
+the internal domain configuration and the available generic Live installers.
+It contains no cluster membership, users, trust, providers, private material,
+or cluster-local node definitions.
 
-`horizon-rs` reads `horizon.dotos` together with a cluster `datom.dotos`
-to derive projected Horizon JSON for CriomOS and CriomOS-home.
+`lib.composeHorizonDefinition` is a parameterized Nix derivation. A caller
+passes explicit immutable `configuration`, `cluster`, and `horizonCompose`
+inputs; it invokes Horizon's typed composer and emits one
+`horizon-definition.datom` file. The function does not pin a cluster, inspect
+sibling paths, or resolve secret references. A deployment passes that produced
+file as its one proposal source, while its local secret authority remains a
+separate runtime input.
