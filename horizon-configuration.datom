@@ -8,7 +8,8 @@
       { [] None None [] None }
       { ssh-ed25519-installer-graphical None None }
       Some.True
-      [ Graphical.{} ] }
+      [ Graphical.{} ]
+      None }
     { live-install-minimal
       Live.{}
       Min
@@ -18,6 +19,7 @@
       { [] None None [] None }
       { ssh-ed25519-installer-minimal None None }
       Some.True
-      [] }
+      []
+      None }
   ]
   { criome [ goldragon.criome.net ] } }
