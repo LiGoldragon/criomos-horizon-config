@@ -3,7 +3,7 @@
       Live.{}
       Min
       Min
-      Metal.{ X86_64 { 2 None None None None Some.installer-media } }
+      Metal.{ X86_64 { 2 None None None Some.installer-media } }
       { Qwerty None }
       { [] None None [] None }
       { ssh-ed25519-installer-graphical None None }
@@ -14,7 +14,7 @@
       Live.{}
       Min
       Min
-      Metal.{ X86_64 { 2 None None None None Some.installer-media } }
+      Metal.{ X86_64 { 2 None None None Some.installer-media } }
       { Qwerty None }
       { [] None None [] None }
       { ssh-ed25519-installer-minimal None None }
