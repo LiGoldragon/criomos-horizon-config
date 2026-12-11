@@ -19,7 +19,7 @@ The boundary is narrow:
 - This repository authors horizon-wide identity and temporary network
   facts.
 - Horizon's typed composer combines this configuration with an explicitly
-  supplied `ClusterDefinition`, then derives projected views from the single
+  supplied `ClusterDefinition` and `HardwareLibrary`, then derives projected views from the single
   resulting `HorizonDefinition`.
 - CriomOS owns runtime defaults and implementation catalogs.
 

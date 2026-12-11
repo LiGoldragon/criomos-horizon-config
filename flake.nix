@@ -10,6 +10,7 @@
         horizonCompose,
         configuration,
         cluster,
+        hardwareLibrary,
       }:
         let
           pkgs = import nixpkgs { inherit system; };
@@ -18,7 +19,7 @@
           nativeBuildInputs = [ horizonCompose ];
         } ''
           mkdir -p "$out"
-          horizon-compose "Compose.{ ${configuration} ${cluster} }" > "$out/horizon-definition.datom"
+          horizon-compose "Compose.{ ${configuration} ${cluster} ${hardwareLibrary} }" > "$out/horizon-definition.datom"
         '';
 
       horizonDefinitionPath = definition: "${definition}/horizon-definition.datom";

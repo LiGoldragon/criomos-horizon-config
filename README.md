@@ -6,7 +6,7 @@ It contains no cluster membership, users, trust, providers, private material,
 or cluster-local node definitions.
 
 `lib.composeHorizonDefinition` is a parameterized Nix derivation. A caller
-passes explicit immutable `configuration`, `cluster`, and `horizonCompose`
+passes explicit immutable `configuration`, `cluster`, `hardwareLibrary`, and `horizonCompose`
 inputs; it invokes Horizon's typed composer and emits an output directory with
 one canonical child, `horizon-definition.datom`. Use
 `lib.horizonDefinitionPath definition` for that child when passing Lojix its
