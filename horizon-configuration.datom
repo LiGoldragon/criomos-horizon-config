@@ -24,4 +24,22 @@
   ]
   { criome [ goldragon.criome.net ] }
   Some.{ media-center 8 8 Media }
-  None }
+  None
+  Some.{
+    [ { PartName.amd-strix-halo
+        [ DecodesAv1 DecodesH264 DecodesHevc DecodesMjpeg DecodesVp9 ]
+        [] }
+      { PartName.intel-comet-lake-u
+        [ DecodesH264 DecodesHevc DecodesMjpeg DecodesMpeg2 DecodesVc1 DecodesVp8 DecodesVp9 ]
+        [] }
+      { PartName.intel-meteor-lake
+        [ DecodesAv1 DecodesH264 DecodesHevc DecodesMjpeg DecodesMpeg2 DecodesVp8 DecodesVp9 ]
+        [] }
+      { PartName.intel-tiger-lake
+        [ DecodesAv1 DecodesH264 DecodesHevc DecodesMjpeg DecodesMpeg2 DecodesVc1 DecodesVp8 DecodesVp9 ]
+        [] } ]
+    [ { «GMKtec EVO-X2» [ amd-strix-halo ] }
+      { ThinkPadE15Gen2Intel [ intel-tiger-lake ] }
+      { ThinkPadT14Gen1Intel [ intel-comet-lake-u ] }
+      { ThinkPadT14Gen5Intel [ intel-meteor-lake ] } ]
+  } }
